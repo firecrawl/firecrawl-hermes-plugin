@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "firecrawl-plugin",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "Search the web and get answers from the source. Ask about a company, a person, a law, an election, a research paper or a stock, and Firecrawl finds the provider that has it in Firecrawl Alexandria, its library of data sources, and shows where the answer came from. For everything else, it searches and reads the live web.",
   "author": {
     "name": "Firecrawl",
