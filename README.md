@@ -14,7 +14,7 @@ Hermes already ships Firecrawl as a backend for its built-in `web_search` and `w
 - **`skills/get-started`**: checks the connection, then gets you to a useful first result
 - **`skills/firecrawl`**: routes each request to the right Firecrawl tool, with a reference per operation
 - **`skills/firecrawl-deep-research`**: cited, multi-source investigations, comparisons, prospect discovery and enrichment
-- **Workflow skills**: `brand-identity`, `business-contact-research`, `design`, `enrich-lead`, `fantasy-sports`, `find-leads`, `flights-and-hotels`, `job-postings`, `local-businesses`, `markets-and-filings`, `news-coverage`, `prices-and-plans`, `property-listings`, `read-docs`, `seo-audit` and `video-transcripts`
+- **Workflow skills**: `brand-identity`, `business-contact-research`, `coupon-codes`, `design`, `enrich-lead`, `fantasy-sports`, `find-leads`, `flights-and-hotels`, `job-postings`, `local-businesses`, `markets-and-filings`, `news-coverage`, `prices-and-plans`, `property-listings`, `read-docs`, `seo-audit` and `video-transcripts`
 
 Requires Hermes Agent 0.22.2 or later, with its MCP support installed.
 
